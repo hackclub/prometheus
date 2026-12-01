@@ -142,9 +142,9 @@ Deleting a message has no confirmation. Destroying a thread shows a confirmation
 
 <img width="453" height="199" alt="2025_10_08_0yz_Kleki" src="https://github.com/user-attachments/assets/da4b4aa3-0171-4b94-9a0e-ed469537f36b" />
 
-## Credits
+## Contributors
 
-- [hackclub/dolly](https://github.com/hackclub/dolly): anchor polls
+- [Jolly Wang](https://github.com/jollyroger182) - Original code for polling adapted from [Dolly](https://github.com/jollyroger182/dolly)
 
 ## License
 
