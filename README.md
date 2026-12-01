@@ -144,7 +144,7 @@ Deleting a message has no confirmation. Destroying a thread shows a confirmation
 
 ## Credits
 
-- [hackclub/dolly](https://github.com/hackclub/dolly): anchor polls
+- [@jollyroger182](https://github.com/jollyroger182): the original code for anchor polls, [dolly](https://github.com/jollyroger182/dolly)
 
 ## License
 
