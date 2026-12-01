@@ -142,6 +142,10 @@ Deleting a message has no confirmation. Destroying a thread shows a confirmation
 
 <img width="453" height="199" alt="2025_10_08_0yz_Kleki" src="https://github.com/user-attachments/assets/da4b4aa3-0171-4b94-9a0e-ed469537f36b" />
 
+## Credits
+
+- [hackclub/dolly](https://github.com/hackclub/dolly): anchor polls
+
 ## License
 
 See [LICENSE](LICENSE) for the legal mumbo jumbo.
