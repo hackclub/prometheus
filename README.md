@@ -144,7 +144,7 @@ Deleting a message has no confirmation. Destroying a thread shows a confirmation
 
 ## Contributors
 
-- [Jolly Wang](https://github.com/jollyroger182) - Original code for polling adapted from [Dolly](https://github.com/jollyroger182/dolly)
+- [@jollyroger182](https://github.com/jollyroger182): the original code for anchor polls, [dolly](https://github.com/jollyroger182/dolly)
 
 ## License
 
