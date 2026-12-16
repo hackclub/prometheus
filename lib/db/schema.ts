@@ -239,3 +239,7 @@ export const channelAuditLogs = pgTable("channel_audit_logs", {
   setBy: text("set_by").notNull(),
   setAt: bigint("set_at", { mode: "number" }).notNull().default(epoch),
 });
+
+export const channelThreadBroadcastBlocks = pgTable("channel_thread_broadcast_blocks", {
+  channelId: text("channel_id").primaryKey(),
+});
