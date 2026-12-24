@@ -12,7 +12,7 @@ Prometheus is a Slack bot that lets community members take responsibility for ke
 **Message shortcuts** (right-click → Message shortcuts):
 
 - **Delete Message**: instantly removes a message
-- **Destroy Thread**: nukes an entire thread; hides it via Slack's moderation API if possible
+- **Destroy Thread**: nukes an entire thread; hides it via Slack's moderation API if possible. Tick **Keep the root message** to delete only the replies
 - **Clear Embeds**: strips link previews from a message
 
 **Slash commands** (invoked via `/pro <subcommand>`):
